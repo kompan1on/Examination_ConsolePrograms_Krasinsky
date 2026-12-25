@@ -23,7 +23,6 @@ def q_sorting(values, q):
         right = len(values)
         while left < right:
             mid = (left + right) // 2
-            # Равные числа должны остаться слева от места вставки.
             if values[mid] <= query:
                 left = mid + 1
             else:
